@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:06:06Z",
+  "generated_at": "2026-12-16T10:11:30Z",
   "installation_id": "8bcfefc7-b93f-4c12-8387-6602657b734e",
   "integrity_flags": [],
-  "log_head_hash": "b1d0d7fc22c17f3be3f5caabb280f90ce2ae570e0aafe6bb03484acca5f86a86",
-  "log_head_seq": 80,
-  "previous_commit": "55c47f49a2a09286411e12ac6f66321c6c28b88c",
-  "previous_snapshot_hash": "942e40735e656b3cc7aeb0832fea0036edac6b8c0d0e3d428fe82f7e60d6d38f",
+  "log_head_hash": "9d81b008a8416d7b3680cefe596d98712fd5bb91151d5da5927d02d74d469505",
+  "log_head_seq": 94,
+  "previous_commit": "290f7beb0e5b18a2597d5bf8ff8a4c3112ad500e",
+  "previous_snapshot_hash": "52aff1faa8b549291f1611c1eb32662e286147316c160c7d3750b7e32452dca5",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "21686e0d-7786-4857-ac26-59ae15c724d7",
+  "snapshot_id": "fbdc3f43-42f8-49aa-86fa-2695a7a5f583",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -417,7 +417,7 @@
           },
           {
             "activity_id": "m4-log-steps",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -426,7 +426,7 @@
           },
           {
             "activity_id": "m4-needs-sorted",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -463,7 +463,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 11,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m4-binary-search"
       },
       {
@@ -681,7 +684,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 299
+    "xp_total": 300
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
